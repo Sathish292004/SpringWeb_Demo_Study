@@ -18,7 +18,7 @@ public class HelloServlet extends HttpServlet {
         res.setContentType("text/html");
 
         PrintWriter out = res.getWriter();
-        out.println("<h2>Fuck Offfff</h2>");
+        out.println("<h2>Hi EveryOne</h2>");
 
     }
 
